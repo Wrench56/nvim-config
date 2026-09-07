@@ -36,6 +36,7 @@ return {
       vim.lsp.enable("gopls")
       vim.lsp.enable("ocamllsp")
       vim.lsp.enable("pylsp")
+      vim.lsp.enable("elp")
 
       vim.lsp.config("rust_analyzer", {
         settings = {
