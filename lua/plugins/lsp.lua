@@ -23,6 +23,7 @@ return {
           map("n", "gi", vim.lsp.buf.implementation, opts)
           map("n", "go", vim.lsp.buf.type_definition,opts)
           map("n", "gr", vim.lsp.buf.references,     opts)
+          map("n", "gc", vim.lsp.buf.incoming_calls, opts)
           map("n", "gs", vim.lsp.buf.signature_help, opts)
           map("n", "<F2>", function() vim.lsp.buf.rename() end, opts)
           map({ "n", "x" }, "<F3>", function() vim.lsp.buf.format({ async = true }) end, opts)
